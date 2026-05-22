@@ -30,16 +30,13 @@ h3 {
 
 
 /*section Hero */
-.hero h1
 
  
-/* Tablet & Mobile */ 
-@media (max-width: 488px) 
-    .navbar-inner 
-        flex-wrap: wrap; 
-
-
-
+/* Tablet & Mobile */
+@media (max-width: 488px) {
+    .navbar-inner {
+    flex-wrap: wrap;
+    } 
     .hamburger span { 
         display: flex; 
     } 
@@ -83,7 +80,7 @@ h3 {
     } 
  
     .cards-grid { 
-        grid-template-columns: 1fr; / 1 Kolom Penuh / 
+        grid-template-columns: 1fr; 
     } 
  
     .steps-grid { 
@@ -98,15 +95,17 @@ h3 {
         grid-template-columns: 1fr; 
         gap: 24px; 
     } 
+}   
 
 
-
-.card {}
+.card {
     background-color:#1e293b;
     border: 1px sold 3334155;
     border-radius: 12px;
     padding: 20px;
     transition: border-color 0.3s, translation 0.2s;
+
+}
 
 
 .cards-cover { 
@@ -119,9 +118,38 @@ h3 {
         transform: translateY(-10px);
 }
 
-/* animasi */
 
+/* Form SILA */
 
+.form-card { 
+    max-width: 640px; 
+    margin: 0 auto; 
+} 
+ 
+fieldset { 
+    border: 1px solid #334155; 
+    border-radius: 12px; 
+    padding: 24px; 
+    background-color: #1e293b; 
+} 
+ 
+legend { 
+    font-size: 1.1rem; 
+    font-weight: 600; 
+    color: #f1f5f9; 
+    padding: 0 8px;
+}
+.form-group { 
+    margin-bottom: 16px; 
+} 
+ 
+.form-group label { 
+    display: block; 
+    font-size: 0.875rem; 
+    font-weight: 600; 
+    color: #e2e8f0; 
+    margin-bottom: 6px;
+}
 
     
 
